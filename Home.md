@@ -10,7 +10,7 @@
 #### 每次登录/user/login
 * input:code
 #### 退出 /user/quit
-* input:user_id
+* input:user_id (登录后返回的内容中的id)
 #### /user/member_activity 会员活动
 * input:无
 ```
@@ -19,5 +19,5 @@
 #### 购买会员 /user/buy_member
 *input:user_id,act_id
 #### 提建议/user/suggest
-*input:user_id
+*input:user_id,txt
 

@@ -7,7 +7,7 @@
 #### 首次授权注册 /user/register 
 * input:code,name 
 * 返回对象
-#### 每次登录/user/login
+#### 每次登录/user/login （相等于查询用户信息接口，sessionId 之后再优化）
 * input:code
 #### 退出 /user/quit
 * input:user_id (登录后返回的内容中的id)

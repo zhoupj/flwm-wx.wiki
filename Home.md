@@ -27,3 +27,7 @@
 *input:pn,sz 页号，分页大小
 #### /index/atcdetail 详情 
 *input：id (上面返回的id)
+
+### 查找页
+
+

@@ -24,7 +24,7 @@
 
 ### 首页
 #### /index/atclist 文章列表 （下拉刷新，不用知道总数）
-*input:pn,sz 页号，分页大小
+*input:pn,sz 页号(从0开始)，分页大小
 #### /index/atcdetail 详情 
 *input：id (上面返回的id)
 

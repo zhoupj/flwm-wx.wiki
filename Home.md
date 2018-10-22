@@ -3,7 +3,8 @@
 {"succ": false, "data": null, "total": 1, "page_size": 0, "code": "3001", "err_desc": "错误"}
 {"succ": true, "data":["a","b","c"], "total": 1, "page_size": 0, "code": "3001", "err_desc": "错误"}
 ```
-### user_api 
+### 我的
+
 #### 首次授权注册 /user/register 
 * input:code,name 
 * 返回对象
@@ -21,3 +22,8 @@
 #### 提建议/user/suggest
 *input:user_id,txt
 
+### 首页
+#### /index/atclist 文章列表 （下拉刷新，不用知道总数）
+*input:pn,sz 页号，分页大小
+#### /index/atcdetail 详情 
+*input：id (上面返回的id)

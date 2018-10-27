@@ -15,7 +15,7 @@
 {"succ": true, "data": "[{\"id\":1,\"act_code\":\"week_v\",\"act_name\":\"\\u5468VIP\",\"act_desc\":\"\\u9650\\u65f6\\u4e94\\u6298\",\"act_state\":1,\"amount\":1090},{\"id\":2,\"act_code\":\"month_v\",\"act_name\":\"\\u6708\\u5ea6VIP\",\"act_desc\":\"\\u9650\\u65f6\\u4e94\\u6298\",\"act_state\":1,\"amount\":3900},{\"id\":3,\"act_code\":\"season_v\",\"act_name\":\"\\u5b63\\u5ea6VIP\",\"act_desc\":\"\\u9650\\u65f6\\u4e94\\u6298\",\"act_state\":1,\"amount\":12900},{\"id\":4,\"act_code\":\"year_v\",\"act_name\":\"\\u5e74\\u5ea6VIP\",\"act_desc\":\"\\u9650\\u65f6\\u4e94\\u6298\",\"act_state\":1,\"amount\":42900}]", "total": 1, "page_size": 0, "code": "1000", "err_desc": ""}
 ```
 #### 购买会员 /user/buy_member
-*input:act_id
+*input:actId
 #### 提建议/user/suggest
 *input:txt
 

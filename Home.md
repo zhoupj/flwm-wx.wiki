@@ -17,7 +17,7 @@
 #### 购买会员 /user/buy_member
 *input:actId
 #### 提建议/user/suggest
-*input:txt
+*input:txt (最长200)
 
 ### 首页
 #### /index/list 文章列表 （下拉刷新，不用知道总数）

@@ -20,9 +20,9 @@
 *input:txt (最长200)
 
 ### 首页
-#### /index/list 文章列表 （下拉刷新，不用知道总数）
+#### /art/list 文章列表 （下拉刷新，不用知道总数）
 *input:pn,sz 页号(从0开始)，分页大小
-#### /index/detail 详情 
+#### /art/detail 详情 
 *input：id (上面返回的id)
 
 ### 查找页

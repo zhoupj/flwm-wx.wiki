@@ -35,11 +35,10 @@ input:
     tradeDate; 交易日期
     totals;总市值
     rps250;股价强度排名
-    fluof250d;一年波动
+    ssr2;净利润排名
     difftohigh250;差值比例
     pettm;市盈率
     turn;换手率
     hkHoldingAmount;港资持仓金额
     fundHolding;基金持仓
-    ssr2;净利润排名
 ```
